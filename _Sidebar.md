@@ -18,4 +18,4 @@
 
 ## 🌊 Agile
 
-- [2023-07-19](https://github.com/penguin-world/backend/wiki/2023%E2%80%9007%E2%80%9019-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2023-07-19](https://github.com/happy-hooky/.github/wiki/2023%E2%80%9007%E2%80%9019-%ED%9A%8C%EC%9D%98%EB%A1%9D)
