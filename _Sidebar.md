@@ -19,4 +19,4 @@
 ## 🌊 Agile
 
 - [2023-07-19](https://github.com/happy-hooky/.github/wiki/2023%E2%80%9007%E2%80%9019-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [2023-07-25](https://github.com/happy-hooky/.github/wiki/2023%E2%80%9007%E2%80%9024-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2023-07-25](https://github.com/happy-hooky/.github/wiki/2023%E2%80%9007%E2%80%9025-%ED%9A%8C%EC%9D%98%EB%A1%9D)
