@@ -6,7 +6,7 @@
 ## 📝 Docs
 
 - [프로젝트 정책]()
-- [API Docs]()
+- [API Docs](https://github.com/orgs/play-hooky/projects/1/views/3?pane=issue&itemId=35317901)
 - [Wireframe](https://www.figma.com/file/eDcMRumd68DgNAqgTd5l5n/%EC%99%80%EC%9D%B4%EC%96%B4-%ED%94%84%EB%A0%88%EC%9E%84?type=design&node-id=0-1&mode=design&t=8gpqx6cToCSyRJyg-0)
 
 ## 🔐 Rules
