@@ -23,4 +23,4 @@
 - [2023-07-26](https://github.com/happy-hooky/.github/wiki/2023%E2%80%9007%E2%80%9026-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2023-07-28](https://github.com/happy-hooky/.github/wiki/2023%E2%80%9007%E2%80%9028-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2023-08-04](https://github.com/play-hooky/.github/wiki/2023%E2%80%9008%E2%80%9004-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [2023-08-09]()
+- [2023-08-09](https://github.com/play-hooky/.github/wiki/2023%E2%80%9009%E2%80%9009-%ED%9A%8C%EC%9D%98%EB%A1%9D)
