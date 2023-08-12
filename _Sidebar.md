@@ -1,6 +1,6 @@
 ## 🏠 Home
 
-- [Home](https://github.com/penguin-world/backend/wiki)
+- [Home](https://github.com/play-hooky/.github/wiki)
 - [Architecture]()
 
 ## 📝 Docs
