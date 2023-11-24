@@ -10,12 +10,6 @@
 - [Wireframe](https://www.figma.com/file/eDcMRumd68DgNAqgTd5l5n/%EC%99%80%EC%9D%B4%EC%96%B4-%ED%94%84%EB%A0%88%EC%9E%84?type=design&node-id=0-1&mode=design&t=8gpqx6cToCSyRJyg-0)
 - [UI Design System](https://www.figma.com/file/eDcMRumd68DgNAqgTd5l5n/%EC%99%80%EC%9D%B4%EC%96%B4-%ED%94%84%EB%A0%88%EC%9E%84?type=design&node-id=35-129&mode=design&t=qX6e78W2e41rrS1w-0)
 
-## 🔐 Rules
-
-- [브랜치 전략]()
-- [PR Convention]()
-- [Issue Convention]()
-- [Backend Convention]()
 
 ## 🌊 Agile
 
