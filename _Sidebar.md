@@ -28,4 +28,4 @@
 - [2023-08-16 API](https://github.com/play-hooky/.github/wiki/2023%E2%80%9008%E2%80%9016-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2023-08-16 DB](https://github.com/play-hooky/.github/wiki/2023%E2%80%9008%E2%80%9016-DB)
 - [2023-08-17](https://github.com/play-hooky/.github/wiki/2023%E2%80%9008%E2%80%9017-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [2023-11-24]()
+- [2023-11-24](https://github.com/play-hooky/.github/wiki/2023-11-24)
