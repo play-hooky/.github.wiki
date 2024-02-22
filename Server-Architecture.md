@@ -8,8 +8,8 @@
 
 ### 📌 Infrastructure
 
-![img.png](static/system-architecture.png)
+![img.png](https://raw.githubusercontent.com/play-hooky/newspeed-server/main/static/system-architecture.png)
 
-![img.png](static/cicd.png)
+![img.png](https://github.com/play-hooky/newspeed-server/raw/main/static/cicd.png)
 
 > cd는 jenkins, github actions 중 도입 고려중입니다,,
